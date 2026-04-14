@@ -1,0 +1,16 @@
+{
+  "version": "1",
+  "kind": "visman",
+  "id": "synthwave-grid",
+  "name": "Synthwave Grid",
+  "description": "Standalone synthwave grid scene package for the VisMan marketplace migration batch.",
+  "entry": "scene.yaml",
+  "tags": [
+    "synthwave",
+    "grid",
+    "scene"
+  ],
+  "sources": [
+    "scene.yaml"
+  ]
+}
